@@ -52,4 +52,75 @@ http://localhost:3000
 Endpoint Reference
 Categories
 
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /categories | Get all categories |
+| POST | /categories | Create category |
+| PATCH | /categories/:id | Update category |
+| DELETE | /categories/:id | Delete category |
+
+
+
+**Equipment**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /equipment | Get all equipment |
+| GET | /equipment/:id | Get one equipment |
+| POST | /equipment | Create equipment |
+| PATCH | /equipment/:id | Update equipment |
+| DELETE | /equipment/:id | Delete equipment |
+
+Filter equipment by status:
+
+/equipment?status=available
+
+
+
+Maintenance Records
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /maintenance_records | Get all records |
+| GET | /maintenance_records/:id | Get one record |
+| POST | /maintenance_records | Create record |
+| PATCH | /maintenance_records/:id | Update record |
+| DELETE | /maintenance_records/:id | Delete record |
+
+Filter maintenance records by equipment:
+
+/maintenance_records?equipment_id=1
+
+**Validation Rules**
+
+**Category**
+
+  - Name cannot be blank
+  - Name must be unique
+  - Name must be at least 3 characters
+    
+**Equipment**
+
+  - Name cannot be blank
+  - Serial number must be unique
+  - Serial number format must be like LAP-001
+  - Status must be available, in_use, or maintenance
+  - MaintenanceRecord
+  - Description cannot be blank
+  - performed_at cannot be in the future
+
+Task Assignment Table
+
+| Task | Owner | Branch | Status |
+|---|---|---|---|
+| 1 - Data model | @yeabsira | task-1-model | Not started |
+| 2 - Seed data | @yeabsira | task-2-seeds | Not started|
+| 3 - Category CRUD | @yeabsira | task-3-categories | not started |
+| 4 - Equipment CRUD | @tsega | task-4-equipment | not started |
+| 5 - MaintenanceRecord CRUD | @tsega | task-5-maintenance | not started |
+| 6 - Business rules | @tsega | task-6-rules | not started |
+| 7 - Edge cases | @tsega_and_yeabsira | task-7-edge-cases | not started |
+
+
+
   
