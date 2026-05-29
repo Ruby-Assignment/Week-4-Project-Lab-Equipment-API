@@ -113,12 +113,12 @@ Task Assignment Table
 
 | Task | Owner | Branch | Status |
 |---|---|---|---|
-| 1 - Data model | @yeabsira | task-1-model | Not started |
-| 2 - Seed data | @yeabsira | task-2-seeds | Not started|
-| 3 - Category CRUD | @yeabsira | task-3-categories | not started |
-| 4 - Equipment CRUD | @tsega | task-4-equipment | not started |
-| 5 - MaintenanceRecord CRUD | @tsega | task-5-maintenance | not started |
-| 6 - Business rules | @tsega | task-6-rules | not started |
+| 1 - Data model | @tsega | task-1-model | Not started |
+| 2 - Seed data | @tsega | task-2-seeds | Not started|
+| 3 - Category CRUD | @tsega | task-3-categories | not started |
+| 4 - Equipment CRUD | @yeabsira | task-4-equipment | not started |
+| 5 - MaintenanceRecord CRUD | @yeabsira | task-5-maintenance | not started |
+| 6 - Business rules | @yeabsira | task-6-rules | not started |
 | 7 - Edge cases | @tsega_and_yeabsira | task-7-edge-cases | not started |
 
 
